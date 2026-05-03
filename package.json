@@ -1,0 +1,16 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "Personal Task Manager with CLI and Web Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": ["task", "manager", "cli", "productivity"],
+  "author": "Саша",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
